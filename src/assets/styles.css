@@ -1,0 +1,133 @@
+/* Styles for UNIQUE Application NO 2 - STUDENTS */
+
+:root {
+    --brand: #2b6cb0;
+    /* primary blue */
+    --muted: #6c757d;
+    --accent: #ffd166;
+    --glass: rgba(255, 255, 255, 0.7);
+    --glass-2: rgba(255, 255, 255, 0.5);
+}
+
+body {
+    font-family: 'Poppins', Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    background: radial-gradient(1200px 600px at 10% 10%, rgba(43, 108, 176, 0.06), transparent 10%), radial-gradient(1000px 400px at 90% 90%, rgba(255, 209, 102, 0.05), transparent 8%), linear-gradient(180deg, #fbfdff 0%, #ffffff 100%);
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* Navbar */
+
+.navbar-brand {
+    font-weight: 700;
+    color: var(--brand) !important;
+    letter-spacing: 0.2px;
+}
+
+/* Center nav actions and add spacing */
+.nav-actions { list-style: none; display: flex; gap: 12px; margin: 0; padding: 0; }
+.nav-actions .nav-item { display: flex; }
+.nav-actions .btn { padding-left: 14px; padding-right: 14px; }
+
+@media (max-width: 767px) {
+    .nav-actions{ flex-direction: column; gap: 8px; padding: 12px; }
+    .nav-actions .nav-item { width: 100%; }
+    .nav-actions .nav-item .btn { width: 100%; justify-content: center; }
+}
+
+
+/* Glass hero */
+
+.app-hero {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.65));
+    -webkit-backdrop-filter: blur(6px) saturate(120%);
+    backdrop-filter: blur(6px) saturate(120%);
+    border-radius: 14px;
+    padding: 28px;
+    margin-top: 18px;
+    box-shadow: 0 8px 30px rgba(16, 24, 40, 0.06);
+    border: 1px solid rgba(43, 108, 176, 0.06);
+}
+
+.hero-accent {
+    background: linear-gradient(90deg, rgba(43, 108, 176, 0.08), rgba(43, 108, 176, 0.02));
+    padding: 10px 14px;
+    border-radius: 10px;
+}
+
+.decorative-card {
+    background: linear-gradient(135deg, rgba(43, 108, 176, 0.06), rgba(255, 209, 102, 0.04));
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.footer {
+    margin-top: 36px;
+    padding: 18px 0;
+    color: var(--muted);
+    text-align: center;
+}
+
+
+/* Student card */
+
+.student-card {
+    border-left: 4px solid var(--brand);
+    padding: 12px;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 6px 18px rgba(16, 24, 40, 0.04);
+}
+
+
+/* CTA button */
+
+.btn-accent {
+    background: linear-gradient(90deg, var(--brand), #1e4f8a);
+    color: white;
+    border: none;
+}
+
+.btn-accent:hover {
+    transform: translateY(-1px);
+}
+
+
+/* Form spacing */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+@media (max-width: 768px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* animations */
+
+.fade-in {
+    animation: fadeIn 420ms ease both;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.muted-small {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
